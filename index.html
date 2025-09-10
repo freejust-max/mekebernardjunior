@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>MEKE Bernard Junior — Portfolio</title>
+      <meta name="description" content="Portfolio de MEKE Bernard Junior — Ingénieur QHSE (QSRI). Digitalisation QHSE, tableaux de bord, audits internes, ISO 9001/14001/45001." />
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="style.css">
+      <script src="script.js"></script>
+    </head>
+    <body>
+      <header>
+        <div class="container">
+          <nav>
+            <div style="display:flex;align-items:center;gap:10px">
+              <img id="navAvatar" alt="Photo de profil" class="avatar" style="width:36px;height:36px" src="image/ma_photo.jpg" />
+              <strong>MEKE Bernard Junior</strong>
+            </div>
+            <div class="nav-links">
+              <a href="#apropos">À propos</a>
+              <a href="#competences">Compétences</a>
+              <a href="#experience">Expériences</a>
+              <a href="#formations">Formations</a>
+              <a href="#certifs">Certifications</a>
+              <a href="#contact">Contact</a>
+              <a class="btn btn-ghost" href="documents/CV_Meke_Bernard_junior.pdf" download>Télécharger le CV</a>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main class="container grid grid-2" id="top">
+        <!-- Colonne de gauche -->
+        <section class="card">
+          <div class="hero">
+            <img id="profilePhoto" class="avatar" alt="Photo de profil" src="image/ma_photo.jpg" />
+            <div>
+              <h1 class="title">Ingénieur QHSE (QSRI)</h1>
+              <p class="subtitle">Digitalisation QHSE • Tableaux de bord • DUERP • Registre incidents / accidents • Tableau suivi KPI HSE • Plans d’évacuation • Audits & ISO 9001/14001/45001</p>
+              <div class="kpis" aria-label="Indicateurs">
+                <div class="kpi"><div class="n">+15 mois</div><div class="hint">d’expérience</div></div>
+                <div class="kpi"><div class="n">200+ </div><div class="hint">membres QHSELAB</div></div>
+                <div class="kpi"><div class="n">2500+</div><div class="hint">abonnés LinkedIn</div></div>
+              </div>
+            </div>
+          </div>
+
+          <hr style="border:0;border-top:1px solid rgba(255,255,255,.08);margin:16px 0">
+
+          <div>
+            <label for="photoInput" class="btn" style="width:100%;justify-content:flex-start">📸 Mettre à jour ma photo</label>
+            <input id="photoInput" class="sr-only" type="file" accept="image/*" />
+            <p class="hint">Votre photo est enregistrée localement (navigateur) et affichée automatiquement.</p>
+          </div>
+
+          <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn btn-primary" href="#contact">Me contacter</a>
+            <a class="btn" href="https://wa.me/237659183245" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn" href="mailto:mekebernardjunior932@gmail.com?subject=Contact%20depuis%20le%20portfolio">Email</a>
+          </div>
+        </section>
+
+        <!-- Colonne de droite -->
+        <section class="grid" style="align-content:start">
+          <section id="apropos" class="card">
+            <h2 class="section-title">À propos</h2>
+            <p>
+              Ingénieur QHSE (QSRI) passionné par la transformation digitale des pratiques QHSE : automatisation des rapports, création d’outils d’inspection, conception de plans d’évacuation, élaboration DUERP, suivi des EPI, Fiche de poste, registre des déchets,et tableaux de bord interactifs. Fondateur et responsable de <strong>QHSELAB</strong> (forum de +200 membres) et panéliste récurrent lors de webinaires.
+            </p>
+          </section>
+
+          <section id="competences" class="card">
+            <h2 class="section-title">Domaines de compétences</h2>
+            <div class="chips">
+              <span class="chip">DUERP</span>
+              <span class="chip">PGES</span>
+              <span class="chip">ISO 9001 / 14001 / 45001</span>
+              <span class="chip">Audits internes</span>
+              <span class="chip">SMQ / SME / SMSST</span>
+              <span class="chip">AMDEC</span>
+              <span class="chip">HAZOP</span>
+              <span class="chip">SWOT</span>
+              <span class="chip">Nœud papillon</span>
+              <span class="chip">Procédures QHSE</span>
+              <span class="chip">Gestion des déchets</span>
+              <span class="chip">Itinéraires environnementaux</span>
+              <span class="chip">Plans d’évacuation</span>
+              <span class="chip">Power BI / Excel avancé</span>
+              <span class="chip">Python</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">HTML5 / CSS</span>
+              <span class="chip">Digitalisation de rapports</span>
+              <span class="chip">Outils d’audit/inspection</span>
+              <span class="chip">Animation de communauté</span>
+            </div>
+          </section>
+
+          <section id="experience" class="card">
+            <h2 class="section-title">Expériences</h2>
+            <div class="timeline">
+              <article class="item">
+                <h4>Fondateur & Responsable — QHSELAB (Yaoundé • Douala)</h4>
+                <div class="meta">Depuis mars 2025</div>
+                <ul class="list">
+                  <li>Animation d’une communauté de +150 membres ; organisation de webinaires et partages pro.</li>
+                  <li>Conception de services QHSE digitaux : rapports automatisés, outils d’audit, tableaux de bord.</li>
+                  <li>Élaboration et digitalisation de plans d’évacuation ; déploiement d’outils personnalisés.</li>
+                </ul>
+              </article>
+              <article class="item">
+                <h4>Panéliste — Webinaires HSE</h4>
+                <div class="meta">Depuis 2023</div>
+                <ul class="list">
+                  <li>Culture sécurité, audits internes, transformation digitale du QHSE.</li>
+                </ul>
+              </article>
+              <article class="item">
+                <h4>Stagiaire — Port Autonome de Douala (Cellule Qualité & Normalisation)</h4>
+                <div class="meta">Avril → Juillet 2024</div>
+                <ul class="list">
+                  <li>Participation aux audits internes et revues de processus ; suivi SME & SMQ.</li>
+                  <li>Contribution à la recertification ISO 9001.</li>
+                </ul>
+              </article>
+              <article class="item">
+                <h4>Adjoint Responsable HSE — CFHEC (Autoroute Yaoundé–Douala)</h4>
+                <div class="meta">Mars 2023 → Mars 2024</div>
+                <ul class="list">
+                  <li>Mise en œuvre & suivi du PGES ; évaluations des sites d’emprunt et carrières.</li>
+                  <li>Sensibilisation du personnel HSE ; gestion des non-conformités.</li>
+                  <li>Rédaction de rapports environnementaux ; traitement des doléances locales.</li>
+                </ul>
+              </article>
+            </div>
+          </section>
+
+          <section id="formations" class="card">
+            <h2 class="section-title">Formations</h2>
+            <ul class="list">
+              <li><strong>2024</strong> — Ingénieur de Conception en QSRI (ESIAC)</li>
+              <li><strong>2022</strong> — Ingénieur des Travaux en QSRI (ESIAC)</li>
+              <li><strong>2019</strong> — Licence en Géologie (Mines et Pétrole) — Université de Yaoundé I</li>
+              <li><strong>2016</strong> — Baccalauréat Série D — Lycée Bilingue de Kobdombo</li>
+            </ul>
+          </section>
+
+          <section id="certifs" class="card">
+            <h2 class="section-title">Certifications (sélection)</h2>
+            <ul class="list">
+              <li>2025 — Fondamentaux de l’action humanitaire — Cornerstone OnDemand Foundation</li>
+              <li>2025 — Microsoft Project (avancé) — Cornerstone OnDemand Foundation</li>
+              <li>2025 — Environnement dans l’action humanitaire — Cornerstone OnDemand Foundation</li>
+              <li>2025 — Organisation des tâches et responsabilités dans un projet — Cornerstone OnDemand Foundation</li>
+              <li>2024 — Enjeux & actions du développement durable — IFDD</li>
+              <li>2023 — Évaluation environnementale — IFDD</li>
+              <li>2023 — Suivi–évaluation — AFD</li>
+              <li>2023 — Droit & protection de l’environnement — IFDD</li>
+              <li>2023 — Risk Management — FACINOV SARL</li>
+            </ul>
+          </section>
+
+          <section id="contact" class="card">
+            <h2 class="section-title">Me contacter</h2>
+            <form id="contactForm" novalidate>
+              <div>
+                <label for="name">Nom</label>
+                <input id="name" name="name" type="text" placeholder="Votre nom" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="vous@exemple.com" required />
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Votre message…" required></textarea>
+              </div>
+              <!-- Champ piège anti-spam (honeypot) -->
+              <input type="text" id="company" name="company" class="sr-only" tabindex="-1" autocomplete="off" />
+              <button class="btn btn-primary" type="submit">Envoyer</button>
+              <p class="hint">Sans serveur : envoi via <code>mailto:</code>. Vous pourrez plus tard brancher Formspree / EmailJS.</p>
+              <div id="formStatus" class="hint" role="status"></div>
+            </form>
+          </section>
+        </section>
+      </main>
+
+      <footer>
+        <div class="container">
+          <p>© <span id="year"></span> MEKE Bernard Junior — Yaoundé / Douala • <a href="tel:+237659183245">+237 659 18 32 45</a> • <a href="mailto:mekebernardjunior932@gmail.com">mekebernardjunior932@gmail.com</a></p>
+        </div>
+      </footer>
+    </body>
+</html>
